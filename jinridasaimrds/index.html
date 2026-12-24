@@ -1,0 +1,951 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>今日大赛mrds_成人短片赛事资讯_每日赛道解析</title>
+<meta name="description" content="今日大赛mrds官方站点，提供每日赛道赛程、入围作品解析、创作者访谈与评审规则，聚焦内容合规与影像表达的成人短片赛事资讯平台。">
+<meta name="keywords" content="今日大赛mrds,成人短片赛事,每日赛道解析,影像表达,创作者访谈">
+<meta name="theme-color" content="#1c2b4a">
+<link rel="canonical" href="https://www.mrds-race.example/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="今日大赛mrds_成人短片赛事资讯_每日赛道解析">
+<meta property="og:description" content="今日大赛mrds官方站点，提供每日赛道赛程、入围作品解析、创作者访谈与评审规则。">
+<meta property="og:locale" content="zh_CN">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.mrds-race.example/#website",
+      "url": "https://www.mrds-race.example/",
+      "name": "今日大赛mrds",
+      "inLanguage": "zh-CN",
+      "description": "聚焦每日赛道赛程与入围影像作品的成人短片赛事资讯平台。",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://www.mrds-race.example/?q={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://www.mrds-race.example/#org",
+      "name": "今日大赛mrds组委会",
+      "url": "https://www.mrds-race.example/",
+      "logo": "https://www.mrds-race.example/logo.png",
+      "foundingDate": "2019-09-01",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "上海",
+        "addressCountry": "CN"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.mrds-race.example/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "今日大赛mrds的赛道每天都会更新吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "赛程按日编排，每日零点解锁当日赛道题目与评分细则，往期赛道保留在档案区可随时回看。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "投稿作品需要满足哪些基本要求？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "作品需为原创、时长不超过25分钟、含完整授权声明，并符合内容分级与合规审核标准。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<style>
+:root{
+  --brand:#1c2b4a;
+  --brand-2:#2f4a7a;
+  --accent:#e0632e;
+  --accent-soft:#fdeee6;
+  --teal:#1f7a6c;
+  --ink:#1a2233;
+  --muted:#5a6577;
+  --line:#dfe4ec;
+  --bg:#f5f7fb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(28,43,74,.10);
+  --maxw:1160px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.55vw + 13.4px,17px);
+}
+img{max-width:100%;height:auto;display:block;border-radius:10px}
+a{color:var(--brand-2);text-decoration:none}
+a:hover,a:focus-visible{color:var(--accent);text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px}
+.wrap{width:min(100% - 2.2rem,var(--maxw));margin-inline:auto}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(28,43,74,.96);
+  backdrop-filter:blur(8px);
+  color:#fff;
+  border-bottom:1px solid rgba(255,255,255,.12);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;min-height:60px}
+.logo{
+  font-size:clamp(1.05rem,1.6vw,1.35rem);font-weight:800;letter-spacing:.02em;
+  color:#fff;white-space:nowrap;
+}
+.logo:hover{text-decoration:none;color:#ffd9c7}
+.logo .dot{color:var(--accent)}
+.nav-toggle{
+  margin-left:auto;display:none;background:transparent;border:1px solid rgba(255,255,255,.4);
+  color:#fff;border-radius:9px;padding:.35rem .7rem;font-size:.9rem;cursor:pointer;
+}
+.nav-toggle:hover{background:rgba(255,255,255,.12)}
+.site-nav ul{display:flex;gap:.15rem;list-style:none;margin:0;padding:0;margin-left:auto}
+.site-nav a{
+  display:block;color:#e7ecf6;padding:.5rem .8rem;border-radius:9px;font-size:.94rem;
+  transition:background .18s,color .18s;
+}
+.site-nav a:hover{background:rgba(255,255,255,.13);color:#fff;text-decoration:none}
+.site-nav a[aria-current="true"]{background:rgba(224,99,46,.9);color:#fff}
+
+/* Hero */
+.hero{
+  background:
+    radial-gradient(1100px 460px at 88% -10%,rgba(224,99,46,.30),transparent 62%),
+    linear-gradient(160deg,#16233d 0%,#1c2b4a 46%,#2f4a7a 100%);
+  color:#fff;padding:clamp(2.6rem,6vw,4.6rem) 0 clamp(2.2rem,5vw,3.6rem);
+  position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -8% -40% auto;width:46vw;height:46vw;max-width:560px;
+  background:radial-gradient(circle,rgba(31,122,108,.35),transparent 66%);border-radius:50%;
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.4rem,4vw,3rem);align-items:center;position:relative;z-index:1}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  font-size:.82rem;letter-spacing:.14em;text-transform:uppercase;
+  color:#ffcdb4;border:1px solid rgba(255,205,180,.42);border-radius:999px;
+  padding:.22rem .8rem;margin:0 0 1rem;
+}
+.eyebrow .pulse{width:8px;height:8px;border-radius:50%;background:var(--accent);animation:pulse 2.2s infinite}
+@keyframes pulse{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(1.7);opacity:.45}}
+h1{font-size:clamp(1.85rem,4.4vw,3rem);line-height:1.24;margin:0 0 1rem;font-weight:800;letter-spacing:.01em}
+h1 mark{background:linear-gradient(transparent 58%,rgba(224,99,46,.55) 58%);color:#fff;padding:0 .1em}
+.hero p.lead{color:#cfd8e8;font-size:clamp(.98rem,1.4vw,1.08rem);margin:0 0 1.5rem;max-width:42ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  border-radius:11px;padding:.72rem 1.3rem;font-weight:600;font-size:.96rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .16s,box-shadow .16s,background .16s;
+  font-family:inherit;text-decoration:none;
+}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:#c9521f;color:#fff;text-decoration:none;transform:translateY(-2px);box-shadow:0 10px 22px rgba(224,99,46,.36)}
+.btn-ghost{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.45);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.2);color:#fff;text-decoration:none;transform:translateY(-2px)}
+.hero-card{
+  background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);
+  border-radius:18px;padding:1.2rem;backdrop-filter:blur(6px);
+}
+.hero-card h2{font-size:1rem;margin:0 0 .8rem;color:#fff;letter-spacing:.04em;font-weight:700}
+.hero-card ul{list-style:none;margin:0;padding:0;display:grid;gap:.55rem}
+.hero-card li{display:flex;gap:.6rem;align-items:flex-start;font-size:.9rem;color:#d6deec}
+.hero-card li b{color:#ffd0b8;font-variant-numeric:tabular-nums}
+
+/* Sections */
+section{padding:clamp(2.4rem,5.4vw,4rem) 0}
+.section-head{max-width:62ch;margin-bottom:clamp(1.4rem,3vw,2.2rem)}
+.section-head .kicker{
+  display:block;font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;
+  color:var(--accent);font-weight:700;margin-bottom:.35rem;
+}
+h2{font-size:clamp(1.35rem,2.6vw,1.95rem);line-height:1.3;margin:0 0 .6rem;font-weight:800;letter-spacing:.01em}
+h3{font-size:clamp(1.05rem,1.6vw,1.2rem);margin:0 0 .45rem;font-weight:700}
+.section-head p{color:var(--muted);margin:0}
+.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* Stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+.stat{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem 1rem;text-align:center;box-shadow:0 2px 10px rgba(28,43,74,.05);
+}
+.stat .num{display:block;font-size:clamp(1.4rem,2.6vw,1.9rem);font-weight:800;color:var(--brand);line-height:1.2}
+.stat .lbl{font-size:.84rem;color:var(--muted)}
+
+/* Filter bar */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.3rem}
+.search-input{
+  flex:1 1 240px;min-width:0;padding:.62rem .9rem;border-radius:11px;border:1px solid var(--line);
+  font-family:inherit;font-size:.95rem;color:var(--ink);background:#fff;
+}
+.search-input:focus{border-color:var(--brand-2);outline:3px solid rgba(47,74,122,.22);outline-offset:1px}
+.tag{
+  border:1px solid var(--line);background:#fff;color:var(--muted);
+  border-radius:999px;padding:.38rem .9rem;font-size:.86rem;cursor:pointer;font-family:inherit;
+  transition:all .16s;
+}
+.tag:hover{border-color:var(--brand-2);color:var(--brand-2)}
+.tag[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600}
+.empty-hint{
+  display:none;padding:1.6rem;text-align:center;color:var(--muted);
+  border:1px dashed var(--line);border-radius:var(--radius);background:#fff;
+}
+.empty-hint.show{display:block}
+
+/* Cards */
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c8d2e4}
+.card .thumb{position:relative;background:#dfe4ec}
+.card .thumb img{aspect-ratio:16/9;object-fit:cover;width:100%;border-radius:0}
+.badge{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(28,43,74,.88);color:#fff;
+  font-size:.74rem;padding:.2rem .6rem;border-radius:999px;letter-spacing:.03em;
+}
+.badge.live{background:var(--accent)}
+.card-body{padding:1rem 1.05rem 1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-meta{font-size:.8rem;color:var(--muted);display:flex;gap:.55rem;flex-wrap:wrap}
+.card-body p{margin:0;font-size:.9rem;color:var(--muted);flex:1}
+.card-actions{
+  display:flex;gap:.5rem;align-items:center;padding:.7rem 1.05rem;border-top:1px solid var(--line);
+  flex-wrap:wrap;
+}
+.mini-btn{
+  background:#fff;border:1px solid var(--line);border-radius:9px;padding:.34rem .7rem;
+  font-size:.82rem;color:var(--muted);cursor:pointer;font-family:inherit;display:inline-flex;
+  align-items:center;gap:.32rem;transition:all .16s;
+}
+.mini-btn:hover{border-color:var(--brand-2);color:var(--brand-2)}
+.mini-btn[data-active="true"]{background:var(--accent-soft);border-color:#f0b59a;color:#b64a1c;font-weight:600}
+.mini-btn.liked{border-color:#f0b59a;color:#b64a1c;background:var(--accent-soft)}
+.tag-chip{
+  font-size:.74rem;color:var(--teal);background:rgba(31,122,108,.1);border-radius:999px;padding:.16rem .6rem;
+}
+
+/* Timeline */
+.timeline{list-style:none;margin:0;padding:0;display:grid;gap:.9rem}
+.tl-item{
+  display:grid;grid-template-columns:auto 1fr;gap:1rem;align-items:start;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1rem 1.1rem;
+}
+.tl-time{
+  font-weight:800;color:var(--brand);font-variant-numeric:tabular-nums;font-size:.95rem;
+  background:linear-gradient(180deg,#eef2fa,#e4eaf6);border-radius:9px;padding:.3rem .6rem;
+  min-width:76px;text-align:center;
+}
+.tl-item h3{margin:0 0 .2rem;font-size:1rem}
+.tl-item p{margin:0;color:var(--muted);font-size:.9rem}
+
+/* Judges */
+.judges{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
+.judge{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem;
+  display:flex;gap:.9rem;align-items:flex-start;transition:border-color .2s,box-shadow .2s,transform .2s;
+  cursor:pointer;
+}
+.judge:hover{transform:translateY(-3px);box-shadow:var(--shadow);border-color:#c8d2e4}
+.judge img{width:62px;height:62px;border-radius:50%;object-fit:cover;flex:0 0 auto}
+.judge h3{font-size:1rem;margin:0}
+.judge .role{font-size:.8rem;color:var(--accent);font-weight:600;display:block;margin-bottom:.3rem}
+.judge p{font-size:.87rem;color:var(--muted);margin:0}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem}
+.faq details{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:.2rem 1.05rem;
+  transition:border-color .2s;
+}
+.faq details[open]{border-color:#c8d2e4;box-shadow:0 4px 16px rgba(28,43,74,.06)}
+.faq summary{
+  cursor:pointer;font-weight:700;padding:.85rem 0;font-size:.98rem;list-style:none;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{
+  content:"＋";color:var(--accent);font-weight:700;font-size:1.15rem;line-height:1;transition:transform .2s;
+}
+.faq details[open] summary::after{content:"－"}
+.faq details p{margin:0 0 1rem;color:var(--muted);font-size:.92rem}
+
+/* CTA banner */
+.cta-band{
+  background:linear-gradient(120deg,#1c2b4a,#2f4a7a);color:#fff;border-radius:18px;
+  padding:clamp(1.6rem,4vw,2.6rem);display:grid;grid-template-columns:1.2fr auto;gap:1.4rem;
+  align-items:center;box-shadow:0 12px 34px rgba(28,43,74,.22);
+}
+.cta-band h2{color:#fff;margin-bottom:.4rem}
+.cta-band p{margin:0;color:#c9d4e6;font-size:.95rem}
+
+/* Footer */
+.site-footer{background:#16233d;color:#aeb9cc;padding:clamp(2rem,4vw,2.8rem) 0 1.4rem;margin-top:clamp(2rem,5vw,3.4rem)}
+.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:.95rem;margin:0 0 .7rem;letter-spacing:.04em}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.42rem;font-size:.88rem}
+.site-footer a{color:#aeb9cc}
+.site-footer a:hover{color:#ffcdb4}
+.site-footer p{font-size:.88rem;margin:0 0 .7rem;max-width:34ch}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.6rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.8rem;color:#8492a8;
+}
+
+/* Back to top */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:44px;height:44px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;cursor:pointer;font-size:1.1rem;
+  box-shadow:0 6px 18px rgba(28,43,74,.35);opacity:0;visibility:hidden;transform:translateY(12px);
+  transition:opacity .22s,transform .22s,visibility .22s;z-index:70;
+}
+.to-top.show{opacity:1;visibility:visible;transform:translateY(0)}
+.to-top:hover{background:var(--accent)}
+
+/* Modal + toast */
+.modal-overlay{
+  position:fixed;inset:0;background:rgba(16,24,40,.62);display:none;align-items:center;justify-content:center;
+  padding:1.2rem;z-index:100;
+}
+.modal-overlay.show{display:flex}
+.modal{
+  background:#fff;border-radius:16px;max-width:460px;width:100%;padding:1.5rem;
+  box-shadow:0 20px 50px rgba(0,0,0,.3);max-height:86vh;overflow:auto;
+}
+.modal h3{margin-top:0}
+.modal p{color:var(--muted);font-size:.92rem}
+.modal-close{
+  float:right;background:none;border:none;font-size:1.3rem;line-height:1;cursor:pointer;color:var(--muted);
+}
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.62rem 1.1rem;border-radius:11px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:opacity .22s,transform .22s;z-index:120;
+  box-shadow:0 8px 22px rgba(0,0,0,.28);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* Responsive */
+@media (max-width:1024px){
+  .cards{grid-template-columns:repeat(2,1fr)}
+  .judges{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .hero-grid{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .cta-band{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex}
+  .site-nav{position:absolute;left:0;right:0;top:100%;background:#16233d;display:none;
+    border-bottom:1px solid rgba(255,255,255,.14);box-shadow:0 14px 28px rgba(0,0,0,.3)}
+  .site-nav.open{display:block}
+  .site-nav ul{flex-direction:column;margin:0;padding:.5rem 0}
+  .site-nav a{padding:.75rem 1.2rem;border-radius:0}
+  .cards{grid-template-columns:1fr}
+  .judges{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .timeline .tl-item{grid-template-columns:1fr;gap:.55rem}
+  .tl-time{justify-self:start}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation-duration:.001s!important;transition-duration:.001s!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body id="top">
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="今日大赛mrds 首页">今日大赛mrds<span class="dot">.</span></a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">菜单 ☰</button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#today" aria-current="true">今日赛道</a></li>
+        <li><a href="#schedule">赛程安排</a></li>
+        <li><a href="#judges">评审团</a></li>
+        <li><a href="#faq">赛事问答</a></li>
+        <li><a href="#join">投稿入口</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow"><span class="pulse" aria-hidden="true"></span>2026 冬季赛季 · 第 47 期开赛</span>
+        <h1 id="heroTitle">今日大赛mrds：<mark>每日赛道</mark>里的影像表达新现场</h1>
+        <p class="lead">今日大赛mrds 以日为单位编排赛道题目，让创作者在清晰的规则与分级审核框架内完成一次完整的短片表达。赛程、评分、入围与回顾，一站可查。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#today">查看今日赛道</a>
+          <a class="btn btn-ghost" href="#join">提交参赛作品</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="今日赛事速览">
+        <h2>今日开赛速览</h2>
+        <ul>
+          <li><b>赛道编号</b> MRDS-2026-1224</li>
+          <li><b>主题方向</b> 夜行、沉默与城市边缘</li>
+          <li><b>时长上限</b> 25 分钟</li>
+          <li><b>截止时间</b> 今日 23:59</li>
+          <li><b>当前投稿</b> 1,284 部 · 评审中 96 部</li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <section aria-label="赛事数据概览">
+    <div class="wrap">
+      <div class="stats">
+        <div class="stat"><span class="num">47</span><span class="lbl">已开赛期数</span></div>
+        <div class="stat"><span class="num">1,284</span><span class="lbl">本期投稿作品</span></div>
+        <div class="stat"><span class="num">96</span><span class="lbl">进入复审作品</span></div>
+        <div class="stat"><span class="num">32</span><span class="lbl">常驻评审成员</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="today" class="alt" aria-labelledby="todayTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Today's Tracks</span>
+        <h2 id="todayTitle">今日大赛mrds 赛道作品精选</h2>
+        <p>以下为本期进入展示环节的入围作品，按主题标签与画面风格分类。可输入关键词检索，或点击标签快速筛选，结果实时更新。</p>
+      </div>
+
+      <div class="filter-bar">
+        <label class="sr-only" for="searchInput" style="position:absolute;left:-9999px">搜索入围作品</label>
+        <input class="search-input" id="searchInput" type="search" placeholder="搜索作品名、主创或主题，例如：夜行">
+        <button class="tag" type="button" data-tag="全部" aria-pressed="true">全部</button>
+        <button class="tag" type="button" data-tag="城市" aria-pressed="false">城市</button>
+        <button class="tag" type="button" data-tag="纪实" aria-pressed="false">纪实</button>
+        <button class="tag" type="button" data-tag="先锋" aria-pressed="false">先锋</button>
+        <button class="tag" type="button" data-tag="女性" aria-pressed="false">女性视角</button>
+      </div>
+
+      <div class="cards" id="cardGrid">
+        <article class="card" data-tag="城市 纪实" data-keywords="夜行 地铁 末班车 城市 纪实">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=800&q=70" alt="夜行·末班地铁：城市夜行者视角下的末班车与站台灯光" loading="lazy">
+            <span class="badge live">今日赛道</span>
+          </div>
+          <div class="card-body">
+            <h3>《夜行·末班地铁》</h3>
+            <div class="card-meta"><span>主创：程砚之</span><span>时长 18′22″</span></div>
+            <p>以末班车为唯一场景，用固定机位记录车厢里逐渐稀疏的乘客。影像克制，环境声与呼吸声构成叙事主线，被认为最贴合本期“城市边缘”命题。</p>
+            <span class="tag-chip">城市</span>
+          </div>
+          <div class="card-actions">
+            <button class="mini-btn like-btn" type="button" aria-pressed="false">♡ 点赞 <span class="like-count">128</span></button>
+            <button class="mini-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="mini-btn copy-btn" type="button">复制链接</button>
+          </div>
+        </article>
+
+        <article class="card" data-tag="纪实 女性" data-keywords="修补 手艺人 女性 纪实 老城 针脚">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=800&q=70" alt="修补人生：老城区女性手艺人整理针线的纪实镜头" loading="lazy">
+            <span class="badge">入围复审</span>
+          </div>
+          <div class="card-body">
+            <h3>《修补人生》</h3>
+            <div class="card-meta"><span>主创：苏晚青</span><span>时长 21′05″</span></div>
+            <p>镜头跟随老城三位女性修补匠，从针脚到生计，逐层展开她们对职业与自我价值的理解。结构平实，细节密度高，是本期纪实向的代表作。</p>
+            <span class="tag-chip">女性视角</span>
+          </div>
+          <div class="card-actions">
+            <button class="mini-btn like-btn" type="button" aria-pressed="false">♡ 点赞 <span class="like-count">213</span></button>
+            <button class="mini-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="mini-btn copy-btn" type="button">复制链接</button>
+          </div>
+        </article>
+
+        <article class="card" data-tag="先锋" data-keywords="静默 空间 先锋 实验 声音 装置">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=800&q=70" alt="静默空间：实验影像中光与暗的交界构图" loading="lazy">
+            <span class="badge">编辑推荐</span>
+          </div>
+          <div class="card-body">
+            <h3>《静默空间》</h3>
+            <div class="card-meta"><span>主创：柯以恒</span><span>时长 12′48″</span></div>
+            <p>全片不设台词，仅以环境声与光线变化推进。创作者把城市噪音重新剪辑成节奏，属于本期先锋方向中完成度较高的一次尝试。</p>
+            <span class="tag-chip">先锋</span>
+          </div>
+          <div class="card-actions">
+            <button class="mini-btn like-btn" type="button" aria-pressed="false">♡ 点赞 <span class="like-count">97</span></button>
+            <button class="mini-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="mini-btn copy-btn" type="button">复制链接</button>
+          </div>
+        </article>
+
+        <article class="card" data-tag="城市" data-keywords="玻璃 霓虹 夜班 城市 夜班清洁工 霓虹">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=800&q=70" alt="玻璃之下：城市霓虹映照下的夜间街道与玻璃幕墙" loading="lazy">
+            <span class="badge">入围复审</span>
+          </div>
+          <div class="card-body">
+            <h3>《玻璃之下》</h3>
+            <div class="card-meta"><span>主创：何见川</span><span>时长 16′10″</span></div>
+            <p>借由写字楼夜班清洁者的动线，串起同一栋楼里不同的生活时间表。画面以玻璃反光为视觉母题，冷调中保留温度。</p>
+            <span class="tag-chip">城市</span>
+          </div>
+          <div class="card-actions">
+            <button class="mini-btn like-btn" type="button" aria-pressed="false">♡ 点赞 <span class="like-count">154</span></button>
+            <button class="mini-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="mini-btn copy-btn" type="button">复制链接</button>
+          </div>
+        </article>
+
+        <article class="card" data-tag="纪实" data-keywords="回家 航班 纪实 候机楼 返乡 等待">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=800&q=70" alt="回家的人：候机楼内等待登机的旅客纪实画面" loading="lazy">
+            <span class="badge">本期新作</span>
+          </div>
+          <div class="card-body">
+            <h3>《回家的人》</h3>
+            <div class="card-meta"><span>主创：林知遥</span><span>时长 19′33″</span></div>
+            <p>把镜头放在候机楼的等待区，记录陌生人之间短暂而真实的交谈。导演放弃旁白，让观众自行拼合每个人的来处与去向。</p>
+            <span class="tag-chip">纪实</span>
+          </div>
+          <div class="card-actions">
+            <button class="mini-btn like-btn" type="button" aria-pressed="false">♡ 点赞 <span class="like-count">176</span></button>
+            <button class="mini-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="mini-btn copy-btn" type="button">复制链接</button>
+          </div>
+        </article>
+
+        <article class="card" data-tag="女性 先锋" data-keywords="声音 女性 夜晚 先锋 独白 城市">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=70" alt="她的夜晚：女性视角下的城市夜景与独白场景" loading="lazy">
+            <span class="badge">编辑推荐</span>
+          </div>
+          <div class="card-body">
+            <h3>《她的夜晚》</h3>
+            <div class="card-meta"><span>主创：温亦岚</span><span>时长 14′27″</span></div>
+            <p>以女性夜间独行为切入点，将环境压迫感与自我安全感之间的张力影像化。声音设计与画面节奏配合紧密，进入本期推荐名单。</p>
+            <span class="tag-chip">女性视角</span>
+          </div>
+          <div class="card-actions">
+            <button class="mini-btn like-btn" type="button" aria-pressed="false">♡ 点赞 <span class="like-count">231</span></button>
+            <button class="mini-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="mini-btn copy-btn" type="button">复制链接</button>
+          </div>
+        </article>
+      </div>
+
+      <p class="empty-hint" id="emptyHint" role="status">没有找到匹配的作品，试试更换关键词或切换到“全部”标签。</p>
+    </div>
+  </section>
+
+  <section id="schedule" aria-labelledby="scheduleTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Schedule</span>
+        <h2 id="scheduleTitle">今日大赛mrds 一日赛程</h2>
+        <p>赛道以日为周期推进，从题目公布到心选公示，每个节点都公开可查，方便创作者与观众同步参与。</p>
+      </div>
+      <ol class="timeline">
+        <li class="tl-item">
+          <span class="tl-time">00:00</span>
+          <div>
+            <h3>赛道题目公布</h3>
+            <p>当日主题、时长上限、分级要求同步上线，投稿通道随即开启，历史赛道题库同时开放回看。</p>
+          </div>
+        </li>
+        <li class="tl-item">
+          <span class="tl-time">09:30</span>
+          <div>
+            <h3>初审与合规核验</h3>
+            <p>评审组对新增投稿进行素材授权、内容分级与音画完整度核验，结果以站内状态实时回写。</p>
+          </div>
+        </li>
+        <li class="tl-item">
+          <span class="tl-time">15:00</span>
+          <div>
+            <h3>入围名单放榜</h3>
+            <p>通过初审的作品进入展示区，观众可逐一点赞与收藏，互动数据将作为心选环节的参考维度。</p>
+          </div>
+        </li>
+        <li class="tl-item">
+          <span class="tl-time">20:00</span>
+          <div>
+            <h3>评审线上圆桌</h3>
+            <p>常驻评审围绕当日入围作品展开公开讨论，重点回应画面语言、结构选择与叙事伦理三类问题。</p>
+          </div>
+        </li>
+        <li class="tl-item">
+          <span class="tl-time">23:59</span>
+          <div>
+            <h3>当日投稿截止</h3>
+            <p>通道关闭后系统沉淀当日数据，心选与复审结果于次日赛程页首屏更新。</p>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="judges" class="alt" aria-labelledby="judgesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Review Panel</span>
+        <h2 id="judgesTitle">今日大赛mrds 常驻评审</h2>
+        <p>评审团由影像创作、声音设计与内容合规三个方向的从业者组成，点击任一成员可查看其评审关注点与本期观察。</p>
+      </div>
+      <div class="judges">
+        <article class="judge" tabindex="0" role="button" data-name="陆怀舟" data-role="影像评审 · 摄影指导" data-note="关注固定机位与长镜头在有限空间内的调度能力，主张让镜头自己承担情绪。">
+          <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=70" alt="影像评审陆怀舟的肖像照" loading="lazy">
+          <div>
+            <h3>陆怀舟</h3>
+            <span class="role">影像评审 · 摄影指导</span>
+            <p>关注有限空间内的调度与光影控制，强调镜头应替创作者说话。</p>
+          </div>
+        </article>
+        <article class="judge" tabindex="0" role="button" data-name="岑望舒" data-role="声音评审 · 声音设计" data-note="看声音是否真正参与叙事，而非仅作背景铺陈；环境声的组织方式往往决定作品气质。">
+          <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=200&q=70" alt="声音评审岑望舒的肖像照" loading="lazy">
+          <div>
+            <h3>岑望舒</h3>
+            <span class="role">声音评审 · 声音设计</span>
+            <p>认为环境声的组织方式决定作品气质，拒绝声音沦为陪衬。</p>
+          </div>
+        </article>
+        <article class="judge" tabindex="0" role="button" data-name="祁子安" data-role="合规评审 · 内容分级" data-note="核验授权链条与分级标注的完整性，确保作品在开放传播场景中保持可预期的表达边界。">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=70" alt="合规评审祁子安的肖像照" loading="lazy">
+          <div>
+            <h3>祁子安</h3>
+            <span class="role">合规评审 · 内容分级</span>
+            <p>核验授权链条与分级标注，守住开放传播场景中的表达边界。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="join" class="alt" aria-labelledby="joinTitle">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2 id="joinTitle">把今天的一个镜头，交给今日大赛mrds</h2>
+          <p>投稿需为原创作品，时长不超过 25 分钟，附完整素材授权声明并完成内容分级标注。提交后可在个人页跟踪初审状态。</p>
+        </div>
+        <div>
+          <button class="btn btn-primary" id="openModal" type="button">打开投稿入口</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faqTitle">今日大赛mrds 常见问题</h2>
+        <p>关于赛道机制、投稿规范与评审流程的常见疑问，点击问题可展开查看答复。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>赛道是每天更新的吗？往期题目还能看吗？</summary>
+          <p>是的。赛程按日编排，每日零点解锁当日赛道题目与评分细则；往期赛道全部保留在档案区，可随时回看题目、入围名单与评审意见，便于比对自身作品的改进方向。</p>
+        </details>
+        <details>
+          <summary>投稿作品需要满足哪些基本要求？</summary>
+          <p>作品须为原创，时长不超过 25 分钟，附完整素材授权声明，并按要求完成内容分级标注。音画完整、无侵权素材、无第三方平台水印是进入初审的基本门槛。</p>
+        </details>
+        <details>
+          <summary>点赞与收藏会影响最终结果吗？</summary>
+          <p>观众互动数据纳入心选环节的参考维度，但不直接决定复审结论。评审结论以画面语言、结构选择与合规完整性为主要依据，两者分别公示，便于创作者了解差异。</p>
+        </details>
+        <details>
+          <summary>未通过初审的作品还能修改后重新提交吗？</summary>
+          <p>可以。初审反馈会指出具体问题所在，创作者在下一期赛道开启后重新提交即可，同一作品每期最多提交一次，避免重复占用评审资源。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>今日大赛mrds</h3>
+        <p>以日为单位的赛道机制，连接创作者的表达与观众的反馈。赛事资讯、赛程安排与评审规则集中发布，欢迎持续关注。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#today">今日赛道</a></li>
+          <li><a href="#schedule">赛程安排</a></li>
+          <li><a href="#judges">评审团</a></li>
+          <li><a href="#faq">赛事问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>参与方式</h3>
+        <ul>
+          <li><a href="#join">投稿入口</a></li>
+          <li><a href="#today">入围作品</a></li>
+          <li><a href="#schedule">赛程节点</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>赛事信息</h3>
+        <ul>
+          <li>冬季赛季第 47 期</li>
+          <li>编辑部：上海</li>
+          <li>更新时间：2026/12/24</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 今日大赛mrds 组委会 · 保留所有权利</span>
+      <span>内容分级审核 · 原创素材授权核验</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+
+<div class="modal-overlay" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="modal-close" id="modalClose" type="button" aria-label="关闭弹窗">×</button>
+    <h3 id="modalTitle">今日大赛mrds 投稿入口</h3>
+    <p id="modalBody">投稿通道将于今日 23:59 关闭。请准备好成片文件、素材授权声明与分级标注说明，提交后可在个人页跟踪初审状态。</p>
+    <button class="btn btn-primary" id="modalOk" type="button">我已知悉，继续投稿</button>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById("navToggle");
+  var siteNav = document.getElementById("siteNav");
+  navToggle.addEventListener("click", function(){
+    var open = siteNav.classList.toggle("open");
+    navToggle.setAttribute("aria-expanded", open ? "true" : "false");
+    navToggle.textContent = open ? "菜单 ✕" : "菜单 ☰";
+  });
+  siteNav.addEventListener("click", function(e){
+    if(e.target.tagName === "A" && window.matchMedia("(max-width:768px)").matches){
+      siteNav.classList.remove("open");
+      navToggle.setAttribute("aria-expanded","false");
+      navToggle.textContent = "菜单 ☰";
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById("toast");
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add("show");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove("show"); }, 2200);
+  }
+
+  /* 搜索 + 标签筛选 */
+  var searchInput = document.getElementById("searchInput");
+  var cards = Array.prototype.slice.call(document.querySelectorAll("#cardGrid .card"));
+  var tags = Array.prototype.slice.call(document.querySelectorAll(".tag"));
+  var emptyHint = document.getElementById("emptyHint");
+  var currentTag = "全部";
+
+  function applyFilter(){
+    var q = (searchInput.value || "").trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tagStr = card.getAttribute("data-tag") || "";
+      var kw = (card.getAttribute("data-keywords") || "") + " " + card.textContent;
+      var tagOk = (currentTag === "全部") || tagStr.indexOf(currentTag) !== -1;
+      var kwOk = !q || kw.toLowerCase().indexOf(q) !== -1;
+      var show = tagOk && kwOk;
+      card.style.display = show ? "" : "none";
+      if(show) visible++;
+    });
+    emptyHint.classList.toggle("show", visible === 0);
+  }
+
+  searchInput.addEventListener("input", applyFilter);
+  searchInput.addEventListener("search", applyFilter);
+  tags.forEach(function(btn){
+    btn.addEventListener("click", function(){
+      currentTag = btn.getAttribute("data-tag");
+      tags.forEach(function(b){ b.setAttribute("aria-pressed", b === btn ? "true" : "false"); });
+      applyFilter();
+      showToast("已筛选：" + currentTag);
+    });
+  });
+
+  /* 点赞 / 收藏 / 复制链接 */
+  document.querySelectorAll(".like-btn").forEach(function(btn){
+    btn.addEventListener("click", function(){
+      var countEl = btn.querySelector(".like-count");
+      var n = parseInt(countEl.textContent, 10) || 0;
+      var pressed = btn.getAttribute("aria-pressed") === "true";
+      if(pressed){
+        countEl.textContent = n - 1;
+        btn.setAttribute("aria-pressed","false");
+        btn.classList.remove("liked");
+        btn.firstChild.nodeValue = "♡ 点赞 ";
+      } else {
+        countEl.textContent = n + 1;
+        btn.setAttribute("aria-pressed","true");
+        btn.classList.add("liked");
+        btn.firstChild.nodeValue = "♥ 已赞 ";
+      }
+    });
+  });
+
+  document.querySelectorAll(".fav-btn").forEach(function(btn){
+    btn.addEventListener("click", function(){
+      var active = btn.getAttribute("aria-pressed") === "true";
+      if(active){
+        btn.setAttribute("aria-pressed","false");
+        btn.removeAttribute("data-active");
+        btn.textContent = "☆ 收藏";
+        showToast("已取消收藏");
+      } else {
+        btn.setAttribute("aria-pressed","true");
+        btn.setAttribute("data-active","true");
+        btn.textContent = "★ 已收藏";
+        showToast("已加入收藏夹");
+      }
+    });
+  });
+
+  document.querySelectorAll(".copy-btn").forEach(function(btn){
+    btn.addEventListener("click", function(){
+      var card = btn.closest(".card");
+      var title = card ? card.querySelector("h3").textContent : "今日大赛mrds";
+      var link = location.origin + location.pathname + location.search + "#today";
+      var done = function(){ showToast("已复制《" + title + "》的链接"); };
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(done).catch(function(){
+          showToast("复制失败，请手动复制地址栏链接");
+        });
+      } else {
+        var ta = document.createElement("textarea");
+        ta.value = link;
+        ta.style.position = "fixed";
+        ta.style.left = "-9999px";
+        document.body.appendChild(ta);
+        ta.select();
+        try{ document.execCommand("copy"); done(); }
+        catch(e){ showToast("复制失败，请手动复制地址栏链接"); }
+        document.body.removeChild(ta);
+      }
+    });
+  });
+
+  /* 评审信息弹窗 */
+  var modal = document.getElementById("modal");
+  var modalTitle = document.getElementById("modalTitle");
+  var modalBody = document.getElementById("modalBody");
+  var modalClose = document.getElementById("modalClose");
+  var modalOk = document.getElementById("modalOk");
+  var defaultTitle = modalTitle.textContent;
+  var defaultBody = modalBody.textContent;
+
+  function openModal(title, body){
+    modalTitle.textContent = title;
+    modalBody.textContent = body;
+    modal.classList.add("show");
+    modalClose.focus();
+  }
+  function closeModal(){
+    modal.classList.remove("show");
+  }
+
+  document.querySelectorAll(".judge").forEach(function(el){
+    function open(){
+      openModal(
+        el.getAttribute("data-name") + " · " + el.getAttribute("data-role"),
+        el.getAttribute("data-note")
+      );
+    }
+    el.addEventListener("click", open);
+    el.addEventListener("keydown", function(e){
+      if(e.key === "Enter" || e.key === " "){ e.preventDefault(); open(); }
+    });
+  });
+
+  document.getElementById("openModal").addEventListener("click", function(){
+    openModal(defaultTitle, defaultBody);
+  });
+
+  modalClose.addEventListener("click", closeModal);
+  modalOk.addEventListener("click", function(){
+    closeModal();
+    showToast("投稿通道已为你保留至 23:59");
+  });
+  modal.addEventListener("click", function(e){
+    if(e.target === modal) closeModal();
+  });
+  document.addEventListener("keydown", function(e){
+    if(e.key === "Escape" && modal.classList.contains("show")) closeModal();
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById("toTop");
+  function onScroll(){
+    if(window.scrollY > 420) toTop.classList.add("show");
+    else toTop.classList.remove("show");
+  }
+  window.addEventListener("scroll", onScroll, {passive:true});
+  onScroll();
+  toTop.addEventListener("click", function(){
+    window.scrollTo({top:0, behavior:"smooth"});
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll(".site-nav a"));
+  var sections = navLinks.map(function(a){
+    return document.querySelector(a.getAttribute("href"));
+  }).filter(Boolean);
+
+  if("IntersectionObserver" in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){
+          navLinks.forEach(function(a){
+            var match = a.getAttribute("href") === "#" + entry.target.id;
+            if(match) a.setAttribute("aria-current","true");
+            else a.removeAttribute("aria-current");
+          });
+        }
+      });
+    }, {rootMargin:"-45% 0px -50% 0px", threshold:0});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+})();
+</script>
+</body>
+</html>
